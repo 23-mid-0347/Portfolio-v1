@@ -14,7 +14,3 @@ I built the site with HTML, CSS, JavaScript, and Vite. With Node.js 22.12+ and n
 npm ci
 npm run dev
 ```
-
-## Credits
-
-[Gazi Jarin’s portfolio](https://www.gazijarin.com/) inspired the design. I used the [Las Vegas circuit layout](https://www.f1-fansite.com/f1-circuits/las-vegas-strip-circuit-layout-records/) for the Pit Wall and [this photo of Lee Chong Wei](https://commons.wikimedia.org/wiki/File:Yonex_IFB_2013_-_Quarterfinal_-_Lee_Chong_Wei_vs_Boonsak_Ponsana_12.jpg) as a pose reference for the AI-generated jump-smash illustration.
