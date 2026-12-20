@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" fill="none" stroke-linecap="round">
+  <path id="lap" stroke="#68eac5" stroke-width="5" d="M341 48 307 19Q300 12 295 20Q289 31 301 42C317 59 301 75 287 75L147 78Q141 78 141 72V49Q141 13 108 13Q105 13 104 18Q103 26 94 22L83 17Q76 13 76 24L75 71Q75 105 52 114C15 129 15 139 13 163Q13 167 18 169L78 198Q115 217 174 219L347 223Q354 223 354 217C354 208 364 211 364 201V87Q364 66 341 48Z"/>
+  <circle fill="#effffc" cx="341" cy="48" r="6"/>
+</svg>
