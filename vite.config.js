@@ -1,8 +1,19 @@
 import { defineConfig } from 'vite'
+
+const host = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL
+const base = process.env.SITE_URL || (host ? 'https://' + host : '')
+const origin = base ? new URL(base).origin : ''
+
 export default defineConfig({
   appType: 'mpa',
   build: { rollupOptions: { input: ['index.html', '404.html', 'resume.html'] } },
   plugins: [
+    {
+      name: 'sharing-urls',
+      transformIndexHtml(html) {
+        return html.replaceAll('__SITE_ORIGIN__', origin)
+      },
+    },
     {
       name: 'track-limits',
       configureServer: serve404,
